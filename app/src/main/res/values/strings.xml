@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">N1遥控器</string>
+
+    <string name="status_no_ip">未设置盒子，点右侧扫描</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_failed">连接失败</string>
+
+    <string name="scan">扫描</string>
+    <string name="scanning">正在扫描局域网…</string>
+    <string name="scan_none">没有发现开着 8080 端口的设备。\n请确认盒子和手机在同一 WiFi，或手动输入 IP。</string>
+    <string name="scan_found">发现以下设备，请选择你的 N1：</string>
+    <string name="manual_input">手动输入 IP</string>
+    <string name="input_hint">例如 192.168.1.113</string>
+    <string name="input_title">输入盒子 IP</string>
+    <string name="input_invalid">IP 格式不对，请检查</string>
+
+    <string name="settings">设置</string>
+    <string name="settings_haptic">振动反馈</string>
+    <string name="settings_level">振动强度</string>
+    <string name="settings_speed">连发速度</string>
+    <string name="settings_gesture_speed">手势速度</string>
+    <string name="settings_mouse_speed">鼠标速度</string>
+    <string name="settings_ip">盒子地址</string>
+    <string name="settings_scan">重新扫描局域网</string>
+    <string name="on">开</string>
+    <string name="off">关</string>
+    <string name="level_low">轻</string>
+    <string name="level_normal">标准</string>
+    <string name="level_strong">强</string>
+    <string name="speed_slow">慢</string>
+    <string name="speed_normal">中</string>
+    <string name="speed_fast">快</string>
+
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="power_confirm_title">确定关机吗？</string>
+    <string name="power_confirm_msg">关机会让盒子直接休眠，需要重新通电或用遥控器唤醒。</string>
+    <string name="power">关机</string>
+    <string name="tip">长按方向键、音量键可连续触发</string>
+    <string name="tip_gesture">轻划走一格 · 按住按节奏连走 · 滑回中间即停 · 轻点 OK</string>
+    <string name="mode_keys">按键</string>
+    <string name="mode_gesture">手势</string>
+    <string name="mode_mouse">鼠标</string>
+    <string name="mouse_preparing">正在启动蓝牙鼠标…</string>
+    <string name="mouse_bt_off">蓝牙没开 · 点这里去打开</string>
+    <string name="mouse_need_pair">手机蓝牙里还没和盒子配对\n（手机名：%1$s）· 点这里看怎么配</string>
+    <string name="mouse_pick">已配对多台设备 · 点这里选哪台是 N1\n（盒子的图标常常显示成手机，属正常）</string>
+    <string name="mouse_hid_reject">盒子没接住蓝牙鼠标连接（%1$s）\n点这里换一台设备试试</string>
+    <string name="mouse_no_bond">手机蓝牙里没有已配对设备，先把盒子和手机配对</string>
+    <string name="mouse_connecting">正在连接盒子…</string>
+    <string name="mouse_ready">已连接 · 滑动移动光标 · 轻点单击 · 按住拖动 · 两指滚动</string>
+    <string name="mouse_unsupported">这台手机不支持蓝牙鼠标模式</string>
+    <string name="mouse_error">蓝牙出错：%1$s</string>
+    <string name="mouse_dialog_title">连接蓝牙鼠标</string>
+    <string name="mouse_dialog_msg">如果已经在系统蓝牙里和盒子配对好了，直接点下面「选已配对设备」，挑中那台写着「类别：手机」的 p230 N1 就行——盒子固件把自己的类别报成了手机，所以系统给它画手机图标，不影响使用。\n\n还没配对的话：1. 点「让手机可被发现」 2. 电视上进入「设置 → 蓝牙」搜索手机名「%1$s」 3. 配对后回到这里。</string>
+    <string name="mouse_btn_discoverable">让手机可被发现</string>
+    <string name="mouse_btn_bt">手机蓝牙设置</string>
+    <string name="mouse_btn_pick">选已配对设备</string>
+    <string name="bt_pick_title">选盒子（按类别排序）</string>
+    <string name="tip_mouse">滑动移动光标 · 轻点单击 · 按住拖动 · 两指滚动</string>
+
+    <string name="label_up">上</string>
+    <string name="label_down">下</string>
+    <string name="label_left">左</string>
+    <string name="label_right">右</string>
+    <string name="label_ok">OK</string>
+    <string name="label_back">返回</string>
+    <string name="label_home">主页</string>
+    <string name="label_menu">菜单</string>
+    <string name="label_vol_minus">音量 −</string>
+    <string name="label_vol_plus">音量 +</string>
+    <string name="label_setting">盒设置</string>
+
+    <string name="cd_scan">扫描盒子</string>
+    <string name="cd_settings">遥控器设置</string>
+    <string name="cd_power">关机</string>
+    <string name="cd_text">输入文字</string>
+    <string name="textbar_hint">点这里输入文字</string>
+
+    <string name="text_title">输入文字</string>
+    <string name="text_hint">用手机输入法在这里打字</string>
+    <string name="text_note">支持英文、数字、空格和常用符号（- = [ ] ; \' / @ + , . * #），大写会按小写发送。\n中文请打拼音字母，再用方向键在盒子的候选里选。</string>
+    <string name="text_enter">发完按一次回车</string>
+    <string name="text_send">发送</string>
+    <string name="text_none">这段里没有能发送的字符</string>
+    <string name="text_skipped">已跳过 %1$d 个无法发送的字符</string>
+    <string name="text_typing">正在输入 %1$d / %2$d</string>
+    <string name="text_done">已输入 %1$d 个字符</string>
+    <string name="text_fail">第 %1$d 个字符没发出去，检查盒子连接</string>
+    <string name="text_clear">清空</string>
+</resources>

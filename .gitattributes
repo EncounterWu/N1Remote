@@ -1,0 +1,12 @@
+* text=auto
+
+# 脚本换行符固定住，避免在 Windows 上 checkout 后 bash 脚本跑不起来
+*.sh   text eol=lf
+build.cmd text eol=crlf
+*.ps1  text eol=crlf
+
+# 二进制资源
+*.png  binary
+*.jpg  binary
+*.jks  binary
+*.apk  binary

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 遥控器机身 -->
+    <path
+        android:pathData="M49,21 L59,21 A12,12 0 0 1 71,33 L71,75 A12,12 0 0 1 59,87 L49,87 A12,12 0 0 1 37,75 L37,33 A12,12 0 0 1 49,21 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- 顶部 OK 键 -->
+    <path
+        android:pathData="M54,29.4 A7.8,7.8 0 1 0 54,45 A7.8,7.8 0 1 0 54,29.4 Z"
+        android:fillColor="#FF6A3D" />
+
+    <!-- 中部方向键 -->
+    <path
+        android:pathData="M48.3,55.6 L59.7,55.6 A3.3,3.3 0 0 1 63,58.9 A3.3,3.3 0 0 1 59.7,62.2 L48.3,62.2 A3.3,3.3 0 0 1 45,58.9 A3.3,3.3 0 0 1 48.3,55.6 Z"
+        android:fillColor="#FF6A3D" />
+
+    <!-- 底部返回键 -->
+    <path
+        android:pathData="M54,71 A4.6,4.6 0 1 0 54,80.2 A4.6,4.6 0 1 0 54,71 Z"
+        android:fillColor="#FF6A3D" />
+</vector>

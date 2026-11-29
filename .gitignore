@@ -1,0 +1,19 @@
+# 构建产物
+build/
+out/
+
+# 签名证书与密码（千万不要提交）
+keystore/
+*.jks
+*.keystore
+
+# IDE / Gradle 相关
+.gradle/
+local.properties
+.idea/
+*.iml
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
